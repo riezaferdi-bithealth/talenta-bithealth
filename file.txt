@@ -1,25 +1,165 @@
 // Task IDs
 // 540893: Siloam Cloud Manage Services
-// 493521: HIS EMR RS Budi Rahayu
 // 448419: AIDO Manage Services
 // 127597: Public Holiday
 // 127664: Sick/Personal Leaves
 // 127673: Paid Leaves/Vacation
+// 127670: Idle/Unallocated Time
 
 // Configuration variables
 X-Csrf-Token: your-csrf-token-here
 Cookie: your-cookie-value-here
 
-540893
-Siloam manage services
+448419
+AIDO Manage Service & Siloam DLCM Project
 09:00:00
 17:00:00
-2025-08-01
-2025-08-01
+2026-10-01
+2026-10-01
 
 448419
-Technical Analysis
+AIDO Manage Service & Siloam DLCM Project
 09:00:00
 17:00:00
-2025-08-04
-2025-08-04
+2026-10-02
+2026-10-02
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-05
+2026-10-05
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-06
+2026-10-06
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-07
+2026-10-07
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-08
+2026-10-08
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-09
+2026-10-09
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-12
+2026-10-12
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-13
+2026-10-13
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-14
+2026-10-14
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-15
+2026-10-15
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-16
+2026-10-16
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-19
+2026-10-19
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-20
+2026-10-20
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-21
+2026-10-21
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-22
+2026-10-22
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-23
+2026-10-23
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-26
+2026-10-26
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-27
+2026-10-27
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-28
+2026-10-28
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-29
+2026-10-29
+
+448419
+AIDO Manage Service & Siloam DLCM Project
+09:00:00
+17:00:00
+2026-10-30
+2026-10-30
